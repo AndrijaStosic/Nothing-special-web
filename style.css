@@ -1,0 +1,168 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+body.home {
+    background-image: url("slika.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+body.pozadinaProjects {
+    background: linear-gradient(to bottom, #516be0,#516be0,#4745de,#6345de,#6b3be6);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.pocetniNavigator {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.pocetniNavigator a:last-child {
+    margin-left: auto; 
+}
+
+button {
+    padding: 14px 36px; 
+    background: linear-gradient(145deg, #5584c2, #1a66a5, #2f03a7);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600; 
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25), inset 0 2px 4px rgba(255,255,255,0.1);
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.03); 
+    box-shadow: 0 8px 18px rgba(0,0,0,0.35), inset 0 2px 6px rgba(255,255,255,0.15);
+}
+
+button:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25), inset 0 1px 3px rgba(0,0,0,0.3);
+}
+
+
+.Text1 {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    color: rgb(121, 166, 218);
+    position: absolute; 
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.centerContainer {
+    display: flex;
+    flex-direction: column; 
+    gap: 30px; 
+    align-items: center;     
+    margin-top: 30px;
+}
+
+.box, .box2 {
+    width: 700px;
+    background: #5584c2;
+    border: 7px solid navy;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.skills {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    align-items: center;     
+    margin-top: 30px;
+}
+
+.skill-box {
+    width: 500px;
+    background: #5584c2;
+    color: white;
+    border: 3px solid navy;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.skill-box h2 {
+    margin-bottom: 15px;
+}
+
+.skill-item {
+    display: inline-block;        
+    background: rgba(255,255,255,0.2); 
+    padding: 8px 15px;
+    margin: 5px;                 
+    border-radius: 8px;           
+    font-weight: 500;
+    transition: transform 0.2s, background 0.2s;
+    cursor: default;
+}
+
+.skill-item:hover {
+    background: rgba(255,255,255,0.4); 
+    transform: translateY(-3px);        
+}
+
+
+.projects-container {
+    display: flex;
+    flex-direction: column;  
+    align-items: center;     
+    gap: 15px;               
+    margin-top: 30px;
+}
+
+.project-box {
+    background-color: #2f03a7;
+    color: aliceblue;
+    border: 3px solid #6345de;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-size: 16px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+
+.project-box.left {
+    align-self: flex-start; 
+}
+
+.project-box.center {
+    align-self: center;     
+}
+
+.project-box.right {
+    align-self: flex-end;   
+}
